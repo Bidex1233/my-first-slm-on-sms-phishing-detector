@@ -16,3 +16,5 @@ Standard SMS spam classifiers achieve >98% accuracy on Western datasets by relyi
 ## How to Run Locally
 1. Install dependencies: `pip install -r requirements.txt`
 2. Run the web app: `streamlit run app.py`
+
+> **Newer versions:** v2 (Nigerian-context text model) is at https://github.com/Bidex1233/my-v.2-phishing-detector-with-Nigeria-s-datas and v3 (text + link analysis) is at https://github.com/Bidex1233/v3_phishing_detection_url_link_detector
